@@ -1,0 +1,6 @@
+node_modules/
+out/
+bin/
+*.log
+# rendered deliverable (regenerate with `npx remotion render ...`)
+horror-reel.mp4
